@@ -1,4 +1,6 @@
-/* regras gerais */
+@import url(variaveis.css);
+
+
 *{
     box-sizing: border-box;
     font-family: 'Cake.otf';
@@ -12,7 +14,7 @@
 
 
 header {
-    background: #482E21;
+    background:var(--cor-pricipal);
     padding: 15px;
     border-radius: 0px 0px 14px 14px;
     text-transform: uppercase;
@@ -47,9 +49,12 @@ main {
 }
 
 table {
-    width: 98%;
+    width: 97%;
     margin: 0 auto;
     margin-bottom: 20px;
+    border-collapse: collapse;
+    border-color: #d1d1d1;
+    font-size: 25px;
 }
 
 img,
@@ -62,10 +67,18 @@ iframe {
     margin: 0 auto;
     display: block;
     margin-bottom: 20px;
+    box-shadow: 16px 0px 20px #313131;
 }
 
+th {
+    padding: 2px;
+    border: 1px solid;
+    color: #000000;
+}
+
+
 footer {
-    background: #482E21;
+    background: var(--cor-pricipal);
     padding: 15px;
     text-align: center;
     color: #FFF;
@@ -77,7 +90,7 @@ body {
 }
 
 h1 {
-    color: #482e21;
+    color: var(--cor-pricipal);
     text-align: center;
     text-transform: uppercase;
     font-size: 50px;
@@ -118,9 +131,12 @@ figure a{
     margin: 0;
 }
 
+#titulo{
+    background-image: url('../img/bolodechocolatereceitaf.jpg');
+    height: 40vh;
+    margin-bottom: 20px;
+    background-repeat: no-repeat;
+}
 
 
 
-
-
-/* final do css do index */
